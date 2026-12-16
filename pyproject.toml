@@ -7,7 +7,7 @@ dependencies = []
 
 [dependency-groups]
 lint = [
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 dev = [
     {include-group = "lint"},
